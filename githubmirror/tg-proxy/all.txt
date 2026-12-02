@@ -1,235 +1,285 @@
-https://t.me/proxy?server=109.73.192.84&port=443&secret=9f72630ed387f8b9e470e7d182be7de4
+https://t.me/proxy?server=167.233.158.211&port=443&secret=ee75697eb1d5af1c6eeef31a41ccf7d77369722e70726f61736973742e636c
 
-https://t.me/proxy?server=79.137.196.223&port=10443&secret=ee63fccdeb9951e5f99d66d274148278b97777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=api-endpoint.burgerking.fun&port=4443&secret=eef4070d44706a556df403944c7c8aa8236170692d656e64706f696e742e6275726765726b696e672e66756e
 
-https://t.me/proxy?server=146.185.208.135&port=443&secret=dd6b3fb02424dbac55fef2da67c8c949
-
-https://t.me/proxy?server=yostavpn.casacam.net&port=443&secret=eefd53c37c26a2c41b56660286b32ee590796f73746176706e2e6361736163616d2e6e6574
-
-https://t.me/proxy?server=95.179.255.101&port=443&secret=ee7a6047adf345e77b0fcb75c92485211a7777772e6d6f7a696c6c612e6f7267
-
-https://t.me/proxy?server=palange-joybar.im.afusbansdkfi.info&port=8443&secret=1603010200010001fc030386e24c3add
-
-https://t.me/proxy?server=tg3.rebirthconnect.com&port=443&secret=eefa363bb56fadd55d91a88924745ae54e7467332e72656269727468636f6e6e6563742e636f6d
-
-https://t.me/proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c
-
-https://t.me/proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b
-
-https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
-
-https://t.me/proxy?server=79.137.196.223&port=19443&secret=ee34faea79631cc8b7b884a3d513857e7b7777772e636c6f7564666c6172652e636f6d
-
-https://t.me/proxy?server=132.243.255.213&port=8443&secret=ee1cb716c75f62f696a1b8381a2261db637777772e7477697463682e7476
+https://t.me/proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65
 
 https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.com&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
 
+https://t.me/proxy?server=79.137.196.223&port=2443&secret=eeeed28dc05b23b7ccba27a3d352abf1467c7777772e636c6f7564666c6172652e636f6d
+
+https://t.me/proxy?server=redflag.cc.tspu.top&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
+
+https://t.me/proxy?server=79.137.196.223&port=16443&secret=ee64cb94437cedd507cf9c4d83fbc229287777772e636c6f7564666c6172652e636f6d
+
+https://t.me/proxy?server=2.31.114.230&port=443&secret=ee63e49cb98ce10634005da11cef6f9f7369722e6368616e63686f616c686f6d62726f2e636c
+
+https://t.me/proxy?server=217.60.25.75&port=443&secret=eeb6453d82f8d6698e666a7f798601961263646e342e7374617469632d63646e2e6e6574
+
+https://t.me/proxy?server=109.73.192.84&port=443&secret=9f72630ed387f8b9e470e7d182be7de4
+
+https://t.me/proxy?server=redflag.yazaebalsyadelatproxy.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363
+
+https://t.me/proxy?server=tg3.rebirthconnect.com&port=443&secret=eefa363bb56fadd55d91a88924745ae54e7467332e72656269727468636f6e6e6563742e636f6d
+
 https://t.me/proxy?server=t1.lava-pro.ru&port=443&secret=eeee8a146043897a2cc8789f98227f3ae774312e6c6176612d70726f2e7275
 
-https://t.me/proxy?server=79.137.196.223&port=15443&secret=ee5d739d0cab70b86961816e3a9c27d4c17777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=cdncove.com&port=443&secret=eea9bf6807ab1fccfb24817bcb05189bf3686f66662e7275
 
-https://t.me/proxy?server=79.137.196.223&port=7443&secret=eeeeb30662ee79541fb143515ad872d2e9dd7777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=79.137.196.223&port=3443&secret=eeee33159ebd0ee0dcafef811a9bc7c2ab8d7777772e636c6f7564666c6172652e636f6d
 
-https://t.me/proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
+https://t.me/proxy?server=79.137.196.223&port=19443&secret=ee34faea79631cc8b7b884a3d513857e7b7777772e636c6f7564666c6172652e636f6d
 
-https://t.me/proxy?server=79.137.196.223&port=1443&secret=eeee52288a1c9bf20ef3423488f8418c3f087777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d086d6170792e636f6d
 
-https://t.me/proxy?server=79.137.196.223&port=8843&secret=eeeecd971a62719a1ccaee3177da037511167777772e636c6f7564666c6172652e636f6d
+https://t.me/proxy?server=132.243.255.213&port=8443&secret=ee1cb716c75f62f696a1b8381a2261db637777772e7477697463682e7476
 
 https://t.me/proxy?server=cdncoast.com&port=443&secret=eea0802366dd565a104bdfb2f9e390c2d4686f66662e7275
 
-https://t.me/proxy?server=m.lumenpost.top&port=443&secret=eeadb7cfebd78712e71db745c9da7281b16d2e6c756d656e706f73742e746f70
+https://t.me/proxy?server=79.137.196.223&port=1443&secret=eeee52288a1c9bf20ef3423488f8418c3f087777772e636c6f7564666c6172652e636f6d
+
+https://t.me/proxy?server=cdnsurf.org&port=443&secret=ee1fb41676342ac3d3d3435e63f9d09b35686f66662e7275
 
 https://t.me/proxy?server=79.137.196.223&port=2053&secret=eeee1701dff011da0ee1313d584fc565187777772e636c6f7564666c6172652e636f6d
 
-https://t.me/socks?server=138.68.60.8&port=1080
+https://t.me/proxy?server=79.137.196.223&port=18443&secret=eefd7ec32323aa5b4fc5cdd6b7dd28836a7777772e636c6f7564666c6172652e636f6d
 
-https://t.me/socks?server=154.23.242.244&port=1080
+https://t.me/proxy?server=79.137.196.223&port=4443&secret=eeee4026e99e99216664b0cb156da676d7707777772e636c6f7564666c6172652e636f6d
+
+https://t.me/proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275
 
 https://t.me/socks?server=104.222.242.132&port=20167
 
-https://t.me/socks?server=104.222.245.104&port=20000
+https://t.me/socks?server=104.129.17.158&port=1081
 
 https://t.me/socks?server=66.253.2.69&port=62000&user=u_rb1dba2&pass=l1tlrdx52v
 
-https://t.me/socks?server=104.222.242.132&port=20000
+https://t.me/socks?server=138.68.60.8&port=1080
 
-https://t.me/socks?server=147.45.60.252&port=1082
+https://t.me/socks?server=216.86.189.254&port=1080
 
-https://t.me/socks?server=159.203.61.169&port=1080
+https://t.me/socks?server=207.189.130.169&port=1080
+
+https://t.me/socks?server=192.169.140.98&port=45739
+
+https://t.me/socks?server=172.104.210.252&port=1080
 
 https://t.me/socks?server=198.199.86.11&port=1080
 
-https://t.me/socks?server=103.88.234.239&port=40002
-
 https://t.me/socks?server=209.97.150.167&port=1080
 
-https://t.me/socks?server=20.83.154.79&port=7070
+https://t.me/socks?server=148.113.175.17&port=1090
+
+https://t.me/socks?server=72.57.228.30&port=62000&user=UBXich0K&pass=VvUAFi2E
+
+https://t.me/socks?server=94.194.166.52&port=42000&user=userLRgK&pass=KsPAxZGn
+
+https://t.me/socks?server=94.194.164.203&port=62000&user=rVkkraqT&pass=2j7CCZQb
+
+https://t.me/socks?server=72.57.228.87&port=62000&user=UBXich0K&pass=VvUAFi2E
+
+https://t.me/socks?server=94.194.165.32&port=62000&user=QyVdo5ks&pass=lcFa8dTH
+
+https://t.me/socks?server=216.132.114.27&port=62000&user=JzufiJ62&pass=75bPoRcB
+
+https://t.me/socks?server=144.225.47.68&port=42000&user=DJy1T0dt&pass=sZnD8GTz
+
+https://t.me/socks?server=103.88.234.239&port=40002
+
+https://t.me/socks?server=94.194.165.96&port=62000&user=QyVdo5ks&pass=lcFa8dTH
+
+https://t.me/socks?server=45.61.188.134&port=44499
+
+https://t.me/socks?server=159.203.61.169&port=1080
+
+https://t.me/socks?server=31.44.5.192&port=1081
+
+https://t.me/socks?server=38.34.16.57&port=1080
 
 https://t.me/socks?server=139.162.78.109&port=1080
 
-https://t.me/socks?server=145.220.227.2&port=3128
-
-https://t.me/socks?server=145.220.227.67&port=8080
+https://t.me/socks?server=43.163.219.10&port=20000
 
 https://t.me/socks?server=134.209.29.120&port=1080
 
 https://t.me/socks?server=145.220.227.24&port=8080
 
-https://t.me/socks?server=183.106.215.208&port=1080
-
-https://t.me/socks?server=123.58.219.171&port=10808
-
-https://t.me/socks?server=161.35.70.249&port=1080
-
-https://t.me/socks?server=65.109.196.122&port=2080
-
 https://t.me/socks?server=145.220.227.28&port=8080
 
-https://t.me/socks?server=128.199.202.122&port=1080
+https://t.me/socks?server=145.220.227.2&port=3128
 
-https://t.me/socks?server=78.142.217.197&port=1080
+https://t.me/socks?server=103.248.150.238&port=42000&user=tB4vN7qP&pass=J5rM2xL9
 
-https://t.me/socks?server=157.90.113.23&port=9052
+https://t.me/socks?server=145.220.227.67&port=8080
 
-https://t.me/socks?server=92.5.95.105&port=1080
+https://t.me/socks?server=183.106.215.208&port=1080
 
-https://t.me/socks?server=220.135.195.152&port=10801
-
-https://t.me/socks?server=65.109.191.247&port=1081
-
-https://t.me/socks?server=64.62.182.172&port=1080
-
-https://t.me/socks?server=139.59.1.14&port=1080
-
-https://t.me/socks?server=83.237.11.138&port=1080
-
-https://t.me/socks?server=116.202.32.250&port=1085
-
-https://t.me/socks?server=212.115.59.74&port=1080
-
-https://t.me/socks?server=45.194.33.12&port=30001
-
-https://t.me/socks?server=103.157.78.22&port=8199
-
-https://t.me/socks?server=45.194.33.12&port=30002
-
-https://t.me/socks?server=89.208.34.183&port=1080
-
-https://t.me/socks?server=42.112.14.230&port=1029
-
-https://t.me/socks?server=178.92.120.194&port=5000
-
-https://t.me/socks?server=118.179.93.24&port=9090
-
-https://t.me/socks?server=116.202.32.250&port=1090
-
-https://t.me/socks?server=79.98.32.62&port=1080
-
-https://t.me/socks?server=66.231.128.103&port=1080
-
-https://t.me/socks?server=5.75.133.113&port=10813
-
-https://t.me/socks?server=195.14.112.144&port=1080
-
-https://t.me/socks?server=212.252.73.120&port=1080
-
-https://t.me/socks?server=27.69.70.18&port=1028
-
-https://t.me/socks?server=5.75.133.113&port=10811
-
-https://t.me/socks?server=49.13.22.249&port=10805
-
-https://t.me/socks?server=95.31.186.105&port=1080
-
-https://t.me/socks?server=116.202.32.250&port=1087
+https://t.me/socks?server=59.11.209.162&port=1080
 
 https://t.me/socks?server=5.255.97.22&port=1080
 
-https://t.me/socks?server=115.127.210.253&port=1080
+https://t.me/socks?server=78.142.217.197&port=1080
 
-https://t.me/socks?server=103.154.90.90&port=9099
+https://t.me/socks?server=43.108.84.178&port=1080
 
-https://t.me/socks?server=49.13.22.249&port=10802
+https://t.me/socks?server=157.90.113.23&port=9052
 
-https://t.me/socks?server=171.253.90.204&port=1079
+https://t.me/socks?server=194.182.178.90&port=1080
 
-https://t.me/socks?server=103.138.145.204&port=1999
+https://t.me/socks?server=58.234.114.199&port=1080
 
-https://t.me/socks?server=95.104.243.66&port=1080
+https://t.me/socks?server=103.248.228.166&port=5555
 
-https://t.me/socks?server=195.182.149.117&port=1080
+https://t.me/socks?server=128.199.202.122&port=1080
 
-https://t.me/socks?server=195.13.182.211&port=443
+https://t.me/socks?server=101.36.104.239&port=10808
 
-https://t.me/socks?server=213.176.74.119&port=1080
+https://t.me/socks?server=177.3.207.6&port=80
 
-https://t.me/socks?server=202.142.153.220&port=1080
+https://t.me/socks?server=94.19.196.185&port=1080
 
-https://t.me/socks?server=184.107.141.142&port=1080
+https://t.me/socks?server=91.151.195.138&port=1080
 
-https://t.me/socks?server=168.253.92.93&port=10808
+https://t.me/socks?server=104.222.242.132&port=20000
 
-https://t.me/socks?server=176.115.192.185&port=1080
+https://t.me/socks?server=104.222.245.104&port=20000
 
-https://t.me/socks?server=118.68.189.6&port=1080
+https://t.me/socks?server=188.255.112.184&port=1080
+
+https://t.me/socks?server=93.100.74.173&port=8088
+
+https://t.me/socks?server=39.106.165.196&port=1080
+
+https://t.me/socks?server=68.104.184.104&port=1080
+
+https://t.me/socks?server=103.18.78.156&port=1080
+
+https://t.me/socks?server=202.155.99.212&port=62000&user=gebHTLF6&pass=APJ7RmY9
+
+https://t.me/socks?server=103.236.190.197&port=1080
+
+https://t.me/socks?server=139.59.1.14&port=1080
 
 https://t.me/socks?server=113.249.111.67&port=1080
 
-https://t.me/socks?server=119.63.130.153&port=1080
+https://t.me/socks?server=103.191.196.71&port=8199
 
-https://t.me/socks?server=31.211.142.115&port=8192
+https://t.me/socks?server=103.14.164.30&port=42000&user=route164JIa2CBPxfy&pass=VAwyJQX0iKMJiyCw5UVK9wGH
 
-https://t.me/socks?server=82.196.69.34&port=1080
+https://t.me/socks?server=81.211.26.237&port=1080
 
-https://t.me/socks?server=158.101.152.7&port=7890
+https://t.me/socks?server=188.132.150.241&port=1080
 
-https://t.me/socks?server=45.8.88.236&port=1080
+https://t.me/socks?server=82.180.146.251&port=10800
 
-https://t.me/socks?server=67.204.153.223&port=1080
+https://t.me/socks?server=20.83.154.79&port=7070
 
-https://t.me/socks?server=103.125.148.146&port=1080
+https://t.me/socks?server=221.176.85.225&port=1080
 
-https://t.me/socks?server=87.255.30.130&port=1080
+https://t.me/socks?server=71.78.199.161&port=1080
 
-https://t.me/socks?server=84.253.122.42&port=1080
+https://t.me/socks?server=79.137.207.45&port=1080
 
-https://t.me/socks?server=103.233.207.34&port=1080
+https://t.me/socks?server=65.21.252.66&port=10808
 
-https://t.me/socks?server=103.142.255.32&port=1080
+https://t.me/socks?server=116.202.32.250&port=1081
 
-https://t.me/socks?server=177.69.198.219&port=1080
+https://t.me/socks?server=123.58.219.171&port=10808
 
-https://t.me/socks?server=94.141.178.82&port=1088
+https://t.me/socks?server=130.255.95.177&port=4080
 
-https://t.me/socks?server=202.4.101.249&port=9090
+https://t.me/socks?server=192.232.48.27&port=1080
 
-https://t.me/socks?server=204.8.189.118&port=1080
+https://t.me/socks?server=23.141.116.9&port=9000
 
-https://t.me/socks?server=171.253.90.204&port=1053
+https://t.me/socks?server=178.92.72.205&port=1080
 
-https://t.me/socks?server=203.189.135.140&port=1080
+https://t.me/socks?server=5.255.123.162&port=1080
 
-https://t.me/socks?server=203.189.152.79&port=1080
+https://t.me/socks?server=5.75.133.113&port=10805
 
-https://t.me/socks?server=46.235.83.76&port=1080
+https://t.me/socks?server=65.21.252.66&port=10806
 
-https://t.me/socks?server=74.112.62.118&port=1080
+https://t.me/socks?server=58.187.97.254&port=1053
 
-https://t.me/socks?server=102.0.14.42&port=1080
+https://t.me/socks?server=88.215.162.59&port=1080
 
-https://t.me/socks?server=45.74.31.41&port=4867
+https://t.me/socks?server=160.251.176.185&port=1080
 
-https://t.me/socks?server=45.74.31.47&port=8842
+https://t.me/socks?server=186.26.95.249&port=61445
 
-https://t.me/socks?server=188.17.153.86&port=11080
+https://t.me/socks?server=158.101.8.92&port=1080
 
-https://t.me/socks?server=69.16.157.244&port=1080&user=ufCobhydz4Wd&pass=JdFlrZhqHP
+https://t.me/socks?server=103.138.145.150&port=1999
 
-https://t.me/socks?server=65.21.252.66&port=10807
+https://t.me/socks?server=183.60.148.6&port=20000
 
-https://t.me/socks?server=45.74.31.41&port=4993
+https://t.me/socks?server=158.179.164.123&port=1080
 
-https://t.me/socks?server=38.172.125.42&port=1080
+https://t.me/socks?server=49.13.22.249&port=10808
 
-https://t.me/socks?server=37.49.224.167&port=1080
+https://t.me/socks?server=221.176.85.238&port=1080
+
+https://t.me/socks?server=161.35.70.249&port=1080
+
+https://t.me/socks?server=110.93.205.254&port=1080
+
+https://t.me/socks?server=195.14.112.144&port=1080
+
+https://t.me/socks?server=178.234.14.86&port=1080
+
+https://t.me/socks?server=45.74.31.47&port=9433
+
+https://t.me/socks?server=49.13.22.249&port=10806
+
+https://t.me/socks?server=45.194.33.12&port=30002
+
+https://t.me/socks?server=89.43.133.56&port=1080
+
+https://t.me/socks?server=212.252.73.120&port=1080
+
+https://t.me/socks?server=103.17.215.9&port=20021
+
+https://t.me/socks?server=212.115.59.74&port=1080
+
+https://t.me/socks?server=103.189.63.149&port=53053
+
+https://t.me/socks?server=212.46.215.90&port=1080
+
+https://t.me/socks?server=111.119.162.248&port=10949
+
+https://t.me/socks?server=202.91.41.102&port=1080
+
+https://t.me/socks?server=115.127.210.253&port=1080
+
+https://t.me/socks?server=143.105.153.7&port=1080
+
+https://t.me/socks?server=184.107.141.142&port=1080
+
+https://t.me/socks?server=45.74.31.42&port=5380
+
+https://t.me/socks?server=91.122.216.160&port=10888
+
+https://t.me/socks?server=160.22.197.58&port=1080
+
+https://t.me/socks?server=61.247.178.146&port=1080
+
+https://t.me/socks?server=202.44.109.138&port=1080
+
+https://t.me/socks?server=128.199.37.92&port=1080
+
+https://t.me/socks?server=103.239.52.100&port=1080
+
+https://t.me/socks?server=49.12.188.170&port=3001
+
+https://t.me/socks?server=221.10.57.128&port=5138
+
+https://t.me/socks?server=188.187.3.75&port=1080
+
+https://t.me/socks?server=171.253.91.148&port=1039
+
+https://t.me/socks?server=185.100.85.64&port=1080
+
+https://t.me/socks?server=103.191.218.119&port=69
+
+https://t.me/socks?server=95.31.19.190&port=1080
