@@ -4,9 +4,7 @@
 #announce: Amirchelios
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://9f61cdf4-810d-4052-bbc7-2da0c8e20104@83.147.18.3:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&path=%2F&pbk=3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA&security=reality&sid=fd8cf7e1173f0edb&sni=www.cloudflare.com#%f0%9f%87%ac%f0%9f%87%a7%20GB%201%20clc-main
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&fp=edge&path=%2F&security=tls&sni=hy.cksurge.ir#%f0%9f%87%ab%f0%9f%87%ae%20FI%201%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HuvCfh7ggVVMgOCIsImFkZCI6IjY0LjgxLjM1LjE3NyIsInBvcnQiOiIyNzk1NyIsImlkIjoiOGE4ZmUzZWQtYTkzNC00NTk5LTk1OWYtZmFmZDIwZDFjYjU5IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyJ9#%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HuvCfh7ggVVMgMTAiLCJhZGQiOiI2NC44MS4zNS4xNzciLCJwb3J0IjoiMTA0NzAiLCJpZCI6IjU5NTkzMzE5LWZhOTUtNDI2YS1kZTkwLWVjZWRlNzg5NjMzMiIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwicGF0aCI6Ii8ifQ#%20clc-main
-vless://67eb6b17-7797-4ded-bf52-423c4c5f6cbd@lists.soloramtin.cyou:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=G7bpUPFSW28-oE6ff8qZac1_apU6PiJ-GHmi7tAPDSY&security=reality&sid=91af08b1ce1f&sni=www.foxsports.com#%f0%9f%87%ba%f0%9f%87%b8%20US%2013%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HuvCfh7ggVVMgMTQiLCJhZGQiOiI0My4xNTMuMTE4LjEwIiwicG9ydCI6IjU1NTc4IiwiaWQiOiJlZDE5YjgzNC05OWZhLTQ4NDUtY2RlYS0wNTQxN2E2YTc3OTgiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInBhdGgiOiIvIn0#%20clc-main
+vmess://eyJ2IjoiMiIsInBzIjoi8J-HuvCfh7ggVVMgNTIiLCJhZGQiOiIxMjkuMTQ2LjE0My44MCIsInBvcnQiOiI0ODExMSIsImlkIjoiZDQ2MDNjYzItZTBlZS00NjUxLTgzZjUtMWRiNWI3MTY4MTc3IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyJ9#%20clc-main
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?alpn=h2&encryption=none&fp=firefox&path=%2F&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#%f0%9f%87%ad%f0%9f%87%b7%20HR%203%20clc-main
+vmess://eyJ2IjoiMiIsInBzIjoi8J-HqfCfh6ogREUgMiIsImFkZCI6IjIxNi4xMDYuMTg3LjEzNyIsInBvcnQiOiI0NDMiLCJpZCI6ImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJob3N0IjoiYXZnb2JlYXQub3JnIiwicGF0aCI6Ii9saW5rdndzIiwidGxzIjoidGxzIiwic25pIjoiYXZnb2JlYXQub3JnIn0#%20clc-main
