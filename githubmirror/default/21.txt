@@ -4,7 +4,4 @@
 #announce: Amirchelios
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&fp=edge&path=%2F&security=tls&sni=hy.cksurge.ir#%f0%9f%87%ab%f0%9f%87%ae%20FI%201%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HuvCfh7ggVVMgNTIiLCJhZGQiOiIxMjkuMTQ2LjE0My44MCIsInBvcnQiOiI0ODExMSIsImlkIjoiZDQ2MDNjYzItZTBlZS00NjUxLTgzZjUtMWRiNWI3MTY4MTc3IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyJ9#%20clc-main
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?alpn=h2&encryption=none&fp=firefox&path=%2F&security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#%f0%9f%87%ad%f0%9f%87%b7%20HR%203%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HqfCfh6ogREUgMiIsImFkZCI6IjIxNi4xMDYuMTg3LjEzNyIsInBvcnQiOiI0NDMiLCJpZCI6ImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJob3N0IjoiYXZnb2JlYXQub3JnIiwicGF0aCI6Ii9saW5rdndzIiwidGxzIjoidGxzIiwic25pIjoiYXZnb2JlYXQub3JnIn0#%20clc-main
+vmess://eyJ2IjoiMiIsInBzIjoi8J-HuvCfh7ggVVMgMjUiLCJhZGQiOiIzOC4yMDkuMTE1LjE4NyIsInBvcnQiOiI0MTc0MCIsImlkIjoiMmFmZWRlNWEtZmYyZC00Yzk4LTg3NjctMTg0OWUzNGFhOWQwIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyJ9#%20clc-main
