@@ -4,18 +4,5 @@
 #announce: Amirchelios
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HuvCfh7ggVVMgNDEiLCJhZGQiOiIzOC45MS4xMDAuNjkiLCJwb3J0IjoiMTI3MCIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJob3N0IjoieG1maGxweS5jb20iLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0#%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HuvCfh7ggVVMgNjEiLCJhZGQiOiIxNjIuMjUxLjYyLjQyIiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwiaG9zdCI6InhtZmhscHkuY29tIiwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9#%20clc-main
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.44.9:19999#%f0%9f%87%ad%f0%9f%87%b0%20HK%207%20clc-main
-vless://d482e657-ef11-45d1-8fc9-1533a26ae35a@156.226.168.118:56045?encryption=none&path=%2F#%f0%9f%87%ad%f0%9f%87%b0%20HK%2013%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HqPCfh78gQ1ogOCIsImFkZCI6IjE3OC44My4xMTQuMTA3IiwicG9ydCI6IjEyNzAiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSJ9#%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HqPCfh78gQ1ogMTciLCJhZGQiOiIxNzguODMuMTE0LjEwNSIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0#%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HqPCfh78gQ1ogMTgiLCJhZGQiOiIxNzguODMuMTE0LjExNCIsInBvcnQiOiIxMTM3MSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIn0#%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HqPCfh6YgQ0EgMSIsImFkZCI6IjE3OC45My4yMTIuMTU5IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ#%20clc-main
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?allow_insecure=0&encryption=none&fp=firefox&path=%2F&security=tls&sni=pl2.omgcloud.ru&type=grpc#%f0%9f%87%b8%f0%9f%87%aa%20SE%203%20clc-main
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@144.31.171.1:443?alpn=http%2F1.1&encryption=none&path=%2F&security=tls&sni=pl2.omgcloud.ru&type=grpc#%f0%9f%87%b8%f0%9f%87%aa%20SE%204%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-Hq_Cfh7cgRlIgNSIsImFkZCI6IjE2Ny4xNy42NC41NCIsInBvcnQiOiIxMjcwIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ#%20clc-main
-vmess://eyJ2IjoiMiIsInBzIjoi8J-HsfCfh7AgTEsgMSIsImFkZCI6IjE1OC4xNzMuMjQ2Ljk4IiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwidGxzIjoidGxzIiwic25pIjoieG1maGxweS5jb20ifQ#%20clc-main
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&path=%2F&security=tls&sni=hy.cksurge.ir#%f0%9f%87%ab%f0%9f%87%ae%20FI%201%20clc-main
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?encryption=none&path=%2F&security=tls&sni=hy.cksurge.ir#%f0%9f%87%ab%f0%9f%87%ae%20FI%202%20clc-main
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRWUpjdTUxbWp2R3kyMERZeUdqOVJQV2NYS3cwRk5ZVERXTlUzZQ==@194.38.23.137:51348#%f0%9f%87%ba%f0%9f%87%a6%20UA%201%20clc-main
+vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?encryption=none&flow=xtls-rprx-vision&path=%2F&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com#%f0%9f%87%ba%f0%9f%87%b8%20US%2059%20clc-main
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&fp=edge&path=%2F&security=tls&sni=hy.cksurge.ir#%f0%9f%87%ab%f0%9f%87%ae%20FI%201%20clc-main
