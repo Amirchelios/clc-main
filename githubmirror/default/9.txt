@@ -1,4 +1,4 @@
-#profile-title: 9-9/25 @Amirchelios
+#profile-title: 9-9/24 @Amirchelios
 #profile-update-interval: 48
 #support-url: https://github.com/Amirchelios/clc-main
 #announce: Amirchelios
@@ -29,6 +29,7 @@ vless://14b02e2a-8930-4afb-8412-ea4a4954ca5b@202.84.53.85:30816?allowInsecure=0&
 vless://948fac3c-42bf-41a6-a5f9-704d36ff0d8d@151.242.165.136:59124?alpn=http%2F1.1&encryption=none&fp=random&host=snippet.fgfw.indevs.in&path=%2Fdanfeng&security=tls&sni=snippet.fgfw.indevs.in&type=ws#JP🇯🇵%20clc-main
 vless://948fac3c-42bf-41a6-a5f9-704d36ff0d8d@103.75.118.144:2053?encryption=none&fp=random&host=snippet.fgfw.ye.gs&path=%2Fdanfeng&security=tls&sni=snippet.fgfw.ye.gs&type=ws#JP🇯🇵%20clc-main
 vless://42f4be04-31d7-477d-9549-c1f79c6b9ee0@51.38.32.227:2096?encryption=none&fp=firefox&pbk=K0iITauuYEqIayR3IB5Ny8MVKyORDJ65rUSHc3tLe1E&security=reality&sid=42c0b628ba6a42a9&sni=play.google.com#FR🇫🇷%20clc-main
+vless://f5c47e9c-914a-4a91-a81e-a5a77bc10fc1@152.228.162.19:80?encryption=none&path=%2Fvless%2F&type=ws#FR🇫🇷%20clc-main
 vmess://eyJ2IjoiMiIsInBzIjoiRlLwn4er8J-HtyIsImFkZCI6Ijk0LjIzMi4yNDcuMTY0IiwicG9ydCI6IjQ0MDMwIiwiaWQiOiIyMmMzOTZhMy05NWRhLTRiZTgtYmVlZi04MzRkMTdkNzU3ODQiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInBhdGgiOiIvIn0#%20clc-main
 vless://948fac3c-42bf-41a6-a5f9-704d36ff0d8d@31.59.121.150:2053?encryption=none&fp=random&host=snippet.fgfw.ye.gs&path=%2Fdanfeng&security=tls&sni=snippet.fgfw.ye.gs&type=ws#FR🇫🇷%20clc-main
 vless://948fac3c-42bf-41a6-a5f9-704d36ff0d8d@51.38.226.4:2053?encryption=none&fp=random&host=snippet.fgfw.ye.gs&path=%2Fdanfeng&security=tls&sni=snippet.fgfw.ye.gs&type=ws#FR🇫🇷%20clc-main
@@ -44,6 +45,7 @@ vless://14b02e2a-8930-4afb-8412-ea4a4954ca5b@119.195.168.105:10973?allowInsecure
 vless://14b02e2a-8930-4afb-8412-ea4a4954ca5b@146.56.43.189:34454?allowInsecure=0&encryption=none&host=ylnhh.cc.cd&insecure=0&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3%40WangCai2&security=tls&sni=ylnhh.cc.cd&type=ws#INT🌍%20clc-main
 vless://14b02e2a-8930-4afb-8412-ea4a4954ca5b@45.77.25.6:48828?allowInsecure=0&encryption=none&host=ylnhh.cc.cd&insecure=0&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3%40WangCai2&security=tls&sni=ylnhh.cc.cd&type=ws#INT🌍%20clc-main
 vless://4dc817f7-2595-4330-a1b0-e35e7c6b803a@www.ptnk.sry-vpn.com:80?encryption=none&host=www.ptnk.sry-vpn.com&path=%2Fvless&type=ws#INT🌍%20clc-main
+vmess://eyJ2IjoiMiIsInBzIjoiSU5U8J-MjSIsImFkZCI6IjM4LjEwNy4yMzQuNTciLCJwb3J0IjoiODAiLCJpZCI6IjU2N2Y0YmU1LTEyYWItNDJlMS1iOGQ5LWRiNmZkMWZkZDMxYyIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0Ijoid3MiLCJob3N0IjoiM2gta2F6YWtoc3RhbjEuMDl2cG4uY29tIiwicGF0aCI6Ii92bWVzcy8ifQ#%20clc-main
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphODIwMWJiZDc0MDQyMGJi@213.156.137.142:43659?Â¬e=@FreeOnlineVPN#INT🌍%20clc-main
 vless://948fac3c-42bf-41a6-a5f9-704d36ff0d8d@83.138.55.120:2053?encryption=none&fp=random&host=snippet.fgfw.ye.gs&path=%2Fdanfeng&security=tls&sni=snippet.fgfw.ye.gs&type=ws#INT🌍%20clc-main
 vless://a58b71d9-7bb6-4c83-b17d-732655d20959@217.13.105.19:1443?encryption=none&flow=xtls-rprx-vision&fp=randomized&pbk=cDLK-I36SU8b7H7u-ZFyoMTjVKnbfQfKjhQvzTf13Dw&security=reality&sid=f6f561090bdf7bf4&sni=alfabank.ru&spx=%2F#INT🌍%20clc-main
