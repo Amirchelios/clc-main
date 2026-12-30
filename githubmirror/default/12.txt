@@ -4,16 +4,8 @@
 #announce: Amirchelios
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpER2p0VjYzYVBXM0U@67.220.73.247:443#United States/Chicago [GH:SoliSpirit/v2ray-configs]%20clc-main
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpUeVdJeTZwYWlGVVg=@38.99.82.34:443#United States/New York [GH:Mahdi0024/ProxyCollector]%20clc-main
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@193.29.139.235:443#The Netherlands [TG]%20clc-main
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@173.244.56.6:443#United States/Phoenix [GH:SoliSpirit/v2ray-configs]%20clc-main
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyMGQwYzM5ZjRkMDhjNmMzNmQ3Y2ZiNmE1ZWI2N2IxNQ==@136.176.66.193:443#Germany/Frankfurt am Main [GH:Mahdi0024/ProxyCollector]%20clc-main
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.183.31:443#Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs]%20clc-main
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.181.222:443#Germany/Frankfurt am Main [TG]%20clc-main
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6eXl3QXV4dWxnaU5PMVQ2STJSeHRHbVJQRkFUTFlIZmpnK0Q5YThQSUsyMD0=@54.246.249.138:443#Ireland/Dublin [GH:Mahdi0024/ProxyCollector]%20clc-main
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0=@8.211.123.22:443#Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs] #2%20clc-main
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6b21DYkx6T3c3NGk0ZzFNa2JEWlplU21qUHZGYmRlU3hVelpPc2grc1p0ND0=@34.247.184.34:443#Ireland/Dublin [GH:Mahdi0024/ProxyCollector] #2%20clc-main
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.178.171:443#Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs] #3%20clc-main
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6SlQySS9laFlUalNkeXV5NkZDWWVvR1N0WUNMbTlucFRRaGdUWm5wT3FSdz0@108.130.116.227:443#Ireland/Dublin [GH:SoliSpirit/v2ray-configs]%20clc-main
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.184.202:443#Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs] #4%20clc-main
+vless://6df7893d-5ea1-4f88-80ef-d95c7e19f319@172.235.58.87:443?encryption=none&fp=chrome&host=itunes.apple.com&packetEncoding=xudp&path=%2Fws&pbk=sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg&security=reality&sid=d9624900&sni=itunes.apple.com&type=ws#United States/Los Angeles [GH:ripaojiedian/freenode] #2%20clc-main
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#United Kingdom/Manchester [GH:SoliSpirit/v2ray-configs]%20clc-main
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.184.38:443#Germany/Frankfurt am Main [GH:Pawdroid/Free-servers]%20clc-main
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.178.216:443#Germany/Frankfurt am Main [GH:Pawdroid/Free-servers] #2%20clc-main
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6TjFuZmREaGg2cVI1Z2tndi96K0FCMHJVMnQzemtLRE0ydlNXUTJrSzRhVT0=@54.72.102.206:443#Ireland/Dublin [GH:SoliSpirit/v2ray-configs]%20clc-main
